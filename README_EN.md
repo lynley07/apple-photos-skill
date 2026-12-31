@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+This skill is also available in the Lynley Skills collection. [View Apple Photos in Lynley Skills](https://github.com/lynnete07/lynley-skills/tree/main/skills/apple-photos)
+
 A safety-gated skill for reviewing large Apple Photos libraries with fewer repetitive decisions.
 
 It analyzes one calendar year at a time, groups photos into review batches, reuses existing albums, creates a verified catch-all album, treats Favorites as neutral selection markers, exports unmodified originals, and executes only explicitly approved deletion plans.

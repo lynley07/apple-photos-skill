@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README_EN.md)
 
+这个 Skill 也收录在 Lynley 的技能合集里。[在 Lynley Skills 中查看 Apple Photos](https://github.com/lynnete07/lynley-skills/tree/main/skills/apple-photos)
+
 这是一个带安全门禁的 Apple Photos skill，帮助用户整理大型照片库，同时减少重复、细碎的决策。
 
 它按年度分析照片库，将照片划分为复核批次，复用已有相册，创建经过覆盖校验的年度兜底相册，把“收藏”作为中性选择标记，导出未修改原件，并且只执行用户明确确认的删除方案。
